@@ -1,0 +1,166 @@
+
+:root {
+  /* Colors */
+  --navy: #0B1F3A;
+  --teal: #14B8A6;
+  --bg: #F8FAFC;
+  --white: #ffffff;
+
+  /* Spacing (hamesha 8px ke multiples) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+
+  /* Card ka design */
+  --radius: 12px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;                                   /* browser ka default gap hatao */
+  background: var(--bg);                       /* page ka background */
+  color: var(--navy);                          /* text ka color */
+  font-family: "Inter", Arial, sans-serif;     /* Inter, na mile to Arial */
+}
+
+
+
+.header {
+  background: var(--navy);
+  color: var(--white);
+  padding: var(--space-3) var(--space-2);
+
+  /* Flexbox: logo aur date ko ek line me rakhta hai */
+  display: flex;
+  justify-content: space-between;   /* ek left, ek right */
+  align-items: center;              /* upar-neeche beech me */
+  flex-wrap: wrap;                  /* jagah kam ho to neeche aa jaye (phone) */
+  gap: var(--space-1);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.date {
+  margin: 0;
+  color: #CBD5E1;
+}
+
+
+.page {
+  max-width: 1100px;                /* bade screen par bahut chauda na ho */
+  margin: 0 auto;                   /* beech me rakho */
+  padding: var(--space-4) var(--space-2);
+}
+
+h2 {
+  margin: 0 0 var(--space-2) 0;
+}
+
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);     /* gol kone */
+  box-shadow: var(--shadow);        /* halka shadow */
+  padding: var(--space-3);
+}
+
+/* Hover: mouse card par aaye to thoda upar uthe */
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.2s;
+}
+
+
+.stats {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.small-text {
+  margin: 0;
+  color: #64748B;
+}
+
+.big-number {
+  margin: var(--space-1) 0 0 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+
+
+.habits {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.emoji {
+  font-size: 40px;
+}
+
+.habit h3 {
+  margin: var(--space-1) 0;
+}
+
+.streak {
+  margin: 0 0 var(--space-2) 0;
+  color: var(--teal);
+  font-weight: 600;
+}
+
+
+button {
+  width: 100%;
+  padding: var(--space-1) var(--space-2);
+  background: var(--teal);
+  color: var(--white);
+  border: none;                     /* default border hatao */
+  border-radius: var(--space-1);
+  font-family: inherit;             /* button me bhi Inter font aaye */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;                  /* mouse par haath wala icon */
+}
+
+button:hover {
+  background: #0F9488;
+}
+
+
+
+.footer {
+  background: var(--navy);
+  color: #CBD5E1;
+  text-align: center;
+  padding: var(--space-3) var(--space-2);
+}
+
+.footer p {
+  margin: 0;
+}
+
+
+
+@media (min-width: 768px) {
+  .header {
+    padding: var(--space-3) var(--space-4);   
+  }
+
+  .page {
+    padding: var(--space-4);
+  }
+}

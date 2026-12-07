@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- Ye line phone par page ko sahi size me dikhane ke liye zaroori hai -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Browser tab me ye naam dikhega -->
+  <title>Habitly</title>
+
+  <!-- Inter font Google se load ho raha hai -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Apni CSS file yahan jodi hai. Naam exactly style.css hona chahiye -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============ 1. HEADER (sabse upar ka navy hissa) ============ -->
+  <header class="header">
+    <h1>🌱 Habitly</h1>
+    <p class="date">Monday, 7 December</p>
+  </header>
+
+
+  <!-- ============ MAIN (page ka asli content) ============ -->
+  <main class="page">
+
+    <!-- ============ 2. SUMMARY ROW (3 stat cards) ============ -->
+    <section class="stats">
+
+      <!-- Stat card 1 -->
+      <div class="card">
+        <p class="small-text">Done today</p>
+        <p class="big-number">3/5</p>
+      </div>
+
+      <!-- Stat card 2 -->
+      <div class="card">
+        <p class="small-text">Best streak</p>
+        <p class="big-number">12 days</p>
+      </div>
+
+      <!-- Stat card 3 -->
+      <div class="card">
+        <p class="small-text">This week</p>
+        <p class="big-number">78%</p>
+      </div>
+
+    </section>
+
+
+    <!-- ============ 3. HABIT CARDS ============ -->
+    <section>
+      <h2>Today's habits</h2>
+
+      <!-- "habits" ek grid hai jisme saare habit cards rahenge -->
+      <div class="habits">
+
+        <!-- Habit card 1. Baaki cards isi ki copy hain, bas emoji/naam/streak badla hai -->
+        <div class="card habit">
+          <div class="emoji">💧</div>
+          <h3>Drink water</h3>
+          <p class="streak">🔥 7 days</p>
+          <button>Complete</button>
+        </div>
+
+        <!-- Habit card 2 -->
+        <div class="card habit">
+          <div class="emoji">🏃</div>
+          <h3>Morning run</h3>
+          <p class="streak">🔥 12 days</p>
+          <button>Complete</button>
+        </div>
+
+        <!-- Habit card 3 -->
+        <div class="card habit">
+          <div class="emoji">📚</div>
+          <h3>Read 20 pages</h3>
+          <p class="streak">🔥 5 days</p>
+          <button>Complete</button>
+        </div>
+
+        <!-- Habit card 4 -->
+        <div class="card habit">
+          <div class="emoji">🧘</div>
+          <h3>Meditate</h3>
+          <p class="streak">🔥 9 days</p>
+          <button>Complete</button>
+        </div>
+
+        <!-- Habit card 5 -->
+        <div class="card habit">
+          <div class="emoji">😴</div>
+          <h3>Sleep by 11 PM</h3>
+          <p class="streak">🔥 3 days</p>
+          <button>Complete</button>
+        </div>
+
+        <!-- Habit card 6 -->
+        <div class="card habit">
+          <div class="emoji">💻</div>
+          <h3>Code for 1 hour</h3>
+          <p class="streak">🔥 10 days</p>
+          <button>Complete</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============ 4. FOOTER (sabse neeche) ============ -->
+  <footer class="footer">
+    <p>Built with the CodGen Frontend Internship | codgen.in</p>
+  </footer>
+
+</body>
+</html>
